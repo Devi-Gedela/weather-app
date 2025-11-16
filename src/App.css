@@ -1,0 +1,131 @@
+/* FIX WHITE AREA ON RIGHT SIDE */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: none !important;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full background container */
+.main {
+  height: 100vh;
+  width: 100%;
+  background-image: url("https://images.unsplash.com/photo-1501973801540-537f08ccae7b");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+}
+
+/* Weather Card */
+.card {
+  width: 100%;
+  max-width: 480px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 26px;
+  border-radius: 18px;
+  text-align: center;
+  backdrop-filter: blur(4px);
+  box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* Heading */
+.title {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+/* Input */
+.input {
+  width: 92%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #333;
+  outline: none;
+}
+
+/* Suggestions dropdown */
+.suggestions {
+  width: 92%;
+  background: #fff;
+  list-style: none;
+  margin: 10px auto 0 auto;
+  padding: 0;
+  border-radius: 10px;
+  box-shadow: 0px 6px 18px rgba(0, 0, 0, 0.18);
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+.suggestions li {
+  padding: 10px 12px;
+  cursor: pointer;
+  text-align: left;
+}
+
+.suggestions li:hover {
+  background: #eef9ff;
+}
+
+/* Weather Icon */
+.icon {
+  width: 120px;
+  margin-top: 10px;
+}
+
+/* Temperature */
+.temp {
+  font-size: 40px;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+/* Details */
+.details {
+  text-align: left;
+  padding: 10px;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+/* Loading & Error */
+.loading {
+  color: #0066cc;
+  font-size: 20px;
+}
+
+.error {
+  color: red;
+  font-size: 20px;
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+  .card {
+    padding: 18px;
+  }
+  .title {
+    font-size: 22px;
+  }
+  .temp {
+    font-size: 34px;
+  }
+  .details {
+    font-size: 15px;
+  }
+}
